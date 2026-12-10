@@ -6,6 +6,7 @@
   --accent: #1D4ED8;
   --border-strong: #5B6B82;
   --on-accent: #fff;
+  --surface: #F1F4F9;
 }
 
 @theme inline {
@@ -17,18 +18,20 @@
   --color-accent: var(--accent);
   --color-border-strong: var(--border-strong);
   --color-on-accent: var(--on-accent);
+  --color-surface: var(--surface);
 
   --breakpoint-tablet: 48rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0A1220;
-    --foreground: #ededed;
-    --accent: #60A5FA;        /* focus ring / active border on dark bg: ~7.4:1 */
-    --border-strong: #8EA0BA; /* input border on dark bg: ~7:1 */
-    --on-accent: #0A1220;     /* button text on accent: ~7.4:1 */
-  }
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark {
+  --background: #0A1220;
+  --foreground: #ededed;
+  --accent: #60A5FA;
+  --border-strong: #8EA0BA;
+  --on-accent: #0A1220;
+  --surface: #121C30;
 }
 
 body {
