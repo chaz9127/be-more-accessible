@@ -7,6 +7,8 @@
   --border-strong: #5B6B82;
   --on-accent: #fff;
   --surface: #F1F4F9;
+  --feature-bg: #0B1F4B;
+  --feature-cta-text: #0B1F4B;
 }
 
 @theme inline {
@@ -19,6 +21,8 @@
   --color-border-strong: var(--border-strong);
   --color-on-accent: var(--on-accent);
   --color-surface: var(--surface);
+  --color-feature-bg: var(--feature-bg);
+  --color-feature-cta-text: var(--feature-cta-text);
 
   --breakpoint-mobile: 40rem;
   --breakpoint-tablet: 48rem;
@@ -33,6 +37,7 @@
   --border-strong: #8EA0BA;
   --on-accent: #0A1220;
   --surface: #121C30;
+  --feature-bg: #142A55;
 }
 
 body {
