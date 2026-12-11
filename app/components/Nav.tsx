@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import Button from './Button'
 import { useState } from 'react'
+import { cn } from '@/lib/cn'
 
 const Nav = () => {
   const [searchTerm, setSearchTerm] = useState<string>('')
@@ -48,7 +49,7 @@ const Nav = () => {
           const isActive = pathname === nav.url
           return (
             <li key={nav.url} className={`inline-block text-sm`}>
-              <Link href={nav.url} aria-current={isActive ? 'page' : undefined } className={`inline-block px-2 py-2 ${isActive ? 'border-b-4 border-accent': ''}`}>
+              <Link href={nav.url} aria-current={isActive ? 'page' : undefined } className={cn('inline-block px-2 py-2', isActive && 'border-b-4 border-accent')}>
                 {nav.title}
               </Link>
             </li>

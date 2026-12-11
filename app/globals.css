@@ -20,6 +20,7 @@
   --color-on-accent: var(--on-accent);
   --color-surface: var(--surface);
 
+  --breakpoint-mobile: 40rem;
   --breakpoint-tablet: 48rem;
 }
 
