@@ -56,9 +56,9 @@ const Nav = () => {
           )
         })}
       </ul>
-      <form role="search" className='flex gap-2' onSubmit={searchArticles}>
+      <form role="search" className='flex gap-2 w-full min-w-0 tablet:w-auto' onSubmit={searchArticles}>
         <label htmlFor="search" className="sr-only">Search articles</label>
-        <input id="search" name="search" type="search" value={searchTerm} onChange={setTerm} placeholder="Search articles" className='placeholder:text-gray-600 dark:placeholder:text-gray-400 min-h-11 max-w-40 border-2 border-border-strong rounded-lg py-2 px-3 font-light'/>
+        <input id="search" name="search" type="search" value={searchTerm} onChange={setTerm} placeholder="Search articles" className='placeholder:text-gray-600 dark:placeholder:text-gray-400 min-h-11 min-w-0 flex-1 tablet:max-w-40 border-2 border-border-strong rounded-lg py-2 px-3 font-light'/>
         <Button type="submit" text="Search" icon="search" />
       </form>
     </nav>

@@ -29,6 +29,8 @@
 }
 
 @custom-variant dark (&:where(.dark, .dark *));
+@custom-variant text-large (&:where([data-text-size="large"], [data-text-size="large"] *));
+@custom-variant text-larger (&:where([data-text-size="larger"], [data-text-size="larger"] *));
 
 .dark {
   --background: #0A1220;

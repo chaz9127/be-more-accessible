@@ -22,11 +22,14 @@ const MULTIPLIERS = [
 const subscribe = () => () => {}
 
 const AccessibilityToolbar = () => {
-    const textSizeLabelId = useId()
     const [textScale, setTextScale] = useState<number>(100)
     const { resolvedTheme, setTheme } = useTheme()
     useEffect(() => {
-        document.documentElement.style.fontSize = `${textScale}%`
+        const root = document.documentElement
+        root.style.fontSize = `${textScale}%`
+
+        const size = MULTIPLIERS.find((m) => m.amount === textScale)?.name.toLowerCase() ?? 'default'
+        root.dataset.textSize = size
     }, [textScale])
 
 
@@ -35,9 +38,9 @@ const AccessibilityToolbar = () => {
     return (
         <section aria-label="Accessibility options" className="min-h-15 bg-surface font-bold flex items-center">
             <div className="w-11/12 max-w-300 mx-auto flex justify-end items-center max-mobile:flex-col max-mobile:gap-2 max-mobile:items-start max-mobile:py-2">
-            <div role="group" aria-labelledby={textSizeLabelId} className="flex justify-end items-center max-mobile:flex-col gap-2 px-2 tablet:px-8 flex-wrap">
-                <span id={textSizeLabelId}>Text Size</span>
-                <div className='flex gap-2'>
+            <div role="group" aria-labelledby="accessibility-text-size" className="flex justify-end items-center max-mobile:items-start max-mobile:flex-col gap-2 px-2 tablet:px-8 flex-wrap">
+                <span id="accessibility-text-size">Text Size</span>
+                <div className='flex gap-2 flex-wrap'>
                     {MULTIPLIERS.map((multi) => {
                         const isActive = textScale === multi.amount
                         return (
