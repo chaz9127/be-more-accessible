@@ -1,14 +1,14 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --accent: #1D4ED8;
-  --border-strong: #5B6B82;
+  --accent: #1d4ed8;
+  --border-strong: #5b6b82;
   --on-accent: #fff;
-  --surface: #F1F4F9;
-  --feature-bg: #0B1F4B;
-  --feature-cta-text: #0B1F4B;
+  --surface: #f1f4f9;
+  --feature-bg: #0b1f4b;
+  --feature-cta-text: #0b1f4b;
 }
 
 @theme inline {
@@ -33,13 +33,13 @@
 @custom-variant text-larger (&:where([data-text-size="larger"], [data-text-size="larger"] *));
 
 .dark {
-  --background: #0A1220;
+  --background: #0a1220;
   --foreground: #ededed;
-  --accent: #60A5FA;
-  --border-strong: #8EA0BA;
-  --on-accent: #0A1220;
-  --surface: #121C30;
-  --feature-bg: #142A55;
+  --accent: #60a5fa;
+  --border-strong: #8ea0ba;
+  --on-accent: #0a1220;
+  --surface: #121c30;
+  --feature-bg: #142a55;
 }
 
 body {
@@ -48,4 +48,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
