@@ -49,7 +49,7 @@ const AccessibilityToolbar = () => {
         <div
           role="group"
           aria-labelledby="accessibility-text-size"
-          className="flex flex-wrap items-center justify-end gap-2 px-2 max-mobile:flex-col max-mobile:items-start tablet:px-8"
+          className="flex flex-wrap items-center justify-end gap-2 max-mobile:flex-col max-mobile:items-start"
         >
           <span id="accessibility-text-size">Text Size</span>
           <div className="flex flex-wrap gap-2">
@@ -71,7 +71,7 @@ const AccessibilityToolbar = () => {
             })}
           </div>
         </div>
-        <div className="flex justify-end px-2 tablet:px-8">
+        <div className="flex justify-end tablet:px-8">
           <Button
             aria-pressed={isDark}
             text={'Dark theme'}

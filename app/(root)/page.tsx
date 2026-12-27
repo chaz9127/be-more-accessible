@@ -4,7 +4,7 @@ import Button from '../components/Button'
 export default function Home() {
   return (
     <div className="flex w-full flex-col font-medium">
-      <section id="intro" className="mt-18 max-w-200">
+      <section id="intro" className="mt-10 max-w-200">
         <h1 className="text-4xl leading-tight wrap-break-word tablet:text-6xl">
           Accessibility for the web, gaming, and more.
         </h1>
@@ -14,9 +14,9 @@ export default function Home() {
           test them.
         </p>
       </section>
-      <section id="latest-article" className="mt-10 text-white">
+      <section id="latest-article" className="mt-10">
         <strong className="text-sm">Latest article</strong>
-        <article className="mt-4 flex flex-col rounded-2xl bg-feature-bg p-12">
+        <article className="mt-4 flex flex-col rounded-2xl bg-feature-bg p-8 text-white">
           <div className="flex items-center gap-12 max-tablet:flex-col">
             <div className="flex-1">
               <div className="flex gap-2">

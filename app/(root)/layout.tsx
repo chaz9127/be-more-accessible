@@ -1,5 +1,6 @@
 import Nav from '../components/Nav'
 import AccessibilityToolbar from '../components/AccessibilityToolbar'
+import Footer from '../components/Footer'
 
 const Layout = ({ children }: { children: React.ReactNode }) => {
   return (
@@ -11,10 +12,11 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
         Skip to Main Content
       </a>
       <AccessibilityToolbar />
-      <div className="mx-auto w-11/12 max-w-300 px-2 font-bold tablet:px-8">
+      <div className="mx-auto w-11/12 max-w-300 px-2 font-bold">
         <Nav />
         <main id="main">{children}</main>
       </div>
+      <Footer />
     </div>
   )
 }

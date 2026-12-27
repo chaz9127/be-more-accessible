@@ -1,0 +1,53 @@
+import { link } from 'fs'
+import Link from 'next/link'
+
+const Footer = () => {
+  const FOOTER_LINKS = [
+    {
+      title: 'Articles',
+      url: '/articles',
+    },
+    {
+      title: 'Web',
+      url: '/articles/web',
+    },
+    {
+      title: 'Gaming',
+      url: '/articles/gaming',
+    },
+    {
+      title: 'About',
+      url: '/about',
+    },
+  ]
+  return (
+    <footer className="mt-10 bg-surface">
+      <div className="m-auto flex w-11/12 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
+        <div className="max-w-120">
+          <h2 className="text-xl font-bold">Be More Accessible</h2>
+          <p className="mt-3 text-lg">
+            A personal project about web and game accessibility. Automated tools
+            find only part of the problems, and so does this site's own testing.
+            The accessibility statement lists what has and hasn't been checked.
+          </p>
+        </div>
+        <div>
+          <ul>
+            {FOOTER_LINKS.map((linkObj) => {
+              return (
+                <li
+                  key={`footer-link-${linkObj.title.toLocaleLowerCase}`}
+                  className="color-link h-10 text-link"
+                >
+                  <Link href={linkObj.url}>{linkObj.title}</Link>
+                </li>
+              )
+            })}
+          </ul>
+        </div>
+      </div>
+    </footer>
+  )
+}
+
+export default Footer

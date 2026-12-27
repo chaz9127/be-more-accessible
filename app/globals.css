@@ -9,6 +9,7 @@
   --surface: #f1f4f9;
   --feature-bg: #0b1f4b;
   --feature-cta-text: #0b1f4b;
+  --link: #1d4dd8;
 }
 
 @theme inline {
@@ -21,6 +22,7 @@
   --color-border-strong: var(--border-strong);
   --color-on-accent: var(--on-accent);
   --color-surface: var(--surface);
+  --color-link: var(--link);
   --color-feature-bg: var(--feature-bg);
   --color-feature-cta-text: var(--feature-cta-text);
 
@@ -39,6 +41,7 @@
   --border-strong: #8ea0ba;
   --on-accent: #0a1220;
   --surface: #121c30;
+  --link: #8db3ff;
   --feature-bg: #142a55;
 }
 
