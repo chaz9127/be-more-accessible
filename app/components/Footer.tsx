@@ -16,13 +16,13 @@ const Footer = () => {
       url: '/articles/gaming',
     },
     {
-      title: 'About',
+      title: 'Web Accessibility Statement',
       url: '/about',
     },
   ]
   return (
     <footer className="mt-10 bg-surface">
-      <div className="m-auto flex w-11/12 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
+      <div className="mx-auto max-w-300 flex w-11/12 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
         <div className="max-w-120">
           <h2 className="text-xl font-bold">Be More Accessible</h2>
           <p className="mt-3 text-lg">
@@ -36,7 +36,7 @@ const Footer = () => {
             {FOOTER_LINKS.map((linkObj) => {
               return (
                 <li
-                  key={`footer-link-${linkObj.title.toLocaleLowerCase}`}
+                  key={`footer-link-${linkObj.title.toLocaleLowerCase()}`}
                   className="color-link h-10 text-link"
                 >
                   <Link href={linkObj.url}>{linkObj.title}</Link>
