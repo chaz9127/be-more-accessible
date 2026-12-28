@@ -1,12 +1,46 @@
 import Tag from '../components/Tag'
 import Button from '../components/Button'
 import Image from 'next/image'
+import ArticlePreview from '../components/ArticlePreview'
+import Link from 'next/link'
 
+const ARTICLES = [
+  {
+    imageSrc: '/images/article-preview.webp',
+    tags: ['Games'],
+    title: 'Subtitles that players can actually read',
+    description:
+      'Size, contrast, speaker labels and background options: the basics of captions in games, with examples.',
+    postedDate: new Date(),
+    readTime: '6 min',
+    slug: '/article-temp',
+  },
+  {
+    imageSrc: '/images/article-preview.webp',
+    tags: ['Web'],
+    title: 'Test with a keyboard before you reach for a tool',
+    description:
+      'Size, contrast, speaker labels and background options: the basics of captions in games, with examples.',
+    postedDate: new Date(),
+    readTime: '6 min',
+    slug: '/article-temp',
+  },
+  {
+    imageSrc: '/images/article-preview.webp',
+    tags: ['Games'],
+    title: 'Remap controls for one-handed play',
+    description:
+      'Size, contrast, speaker labels and background options: the basics of captions in games, with examples.',
+    postedDate: new Date(),
+    readTime: '6 min',
+    slug: '/article-temp',
+  },
+]
 export default function Home() {
   return (
     <>
-      <div className="flex w-full flex-col font-medium">
-        <section id="intro" className="mt-10 max-w-200">
+      <div className="mx-auto flex w-11/12 max-w-300 flex-col font-medium">
+        <section id="intro" className="mt-10 max-w-200 px-2">
           <h1 className="text-4xl leading-tight wrap-break-word tablet:text-6xl">
             Accessibility for the web, gaming, and more.
           </h1>
@@ -16,7 +50,7 @@ export default function Home() {
             who test them.
           </p>
         </section>
-        <section id="latest-article" className="mt-10">
+        <section id="latest-article" className="mt-10 px-2">
           <strong className="text-3xl">Latest article</strong>
           <article className="mt-4 flex flex-col rounded-2xl bg-feature-bg p-8 text-white">
             <div className="flex items-center gap-12 max-tablet:flex-col">
@@ -53,6 +87,19 @@ export default function Home() {
             </div>
           </article>
         </section>
+      </div>
+      <div id="more-articles" className="mt-10 w-full bg-surface px-6">
+        <div className="mx-auto w-11/12 max-w-300 px-2 py-16">
+          <strong className="text-3xl">More articles</strong>
+          <div className="mt-6 flex justify-between gap-6 max-tablet:flex-col">
+            {ARTICLES.map((article) => (
+              <ArticlePreview key={article.title} {...article} />
+            ))}
+          </div>
+          <div className="mt-8 text-lg font-bold text-link">
+            <Link href="/articles">Browse all articles</Link>
+          </div>
+        </div>
       </div>
     </>
   )

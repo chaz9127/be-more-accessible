@@ -44,7 +44,7 @@ const Nav = () => {
   return (
     <nav
       aria-label="Main"
-      className="flex min-h-19 w-full items-center justify-between max-tablet:flex-col max-tablet:items-start max-tablet:gap-2 max-tablet:pt-4"
+      className="mx-auto flex min-h-19 w-11/12 max-w-300 items-center justify-between font-bold max-tablet:flex-col max-tablet:items-start max-tablet:gap-2 max-tablet:pt-4"
     >
       <Link href="/" className="text-lg">
         Be More Accessible

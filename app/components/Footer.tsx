@@ -21,7 +21,7 @@ const Footer = () => {
   ]
   return (
     <footer className="border-t border-t-border-strong">
-      <div className="mx-auto flex w-11/12 max-w-300 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
+      <div className="mx-auto flex w-11/12 max-w-300 justify-start gap-16 px-2 pt-10 max-mobile:flex-col">
         <div className="max-w-120">
           <h2 className="text-xl font-bold">Be More Accessible</h2>
           <p className="mt-3 text-lg">
@@ -46,7 +46,7 @@ const Footer = () => {
           </ul>
         </div>
       </div>
-      <p className="mx-auto w-11/12 max-w-300 px-2 pb-10 text-muted">
+      <p className="mx-auto mt-2 w-11/12 max-w-300 px-2 pb-10 text-muted">
         &copy; 2026 Hand coded by{' '}
         <a className="text-link underline" href="https://chasani.dev">
           Chasani Douglas
