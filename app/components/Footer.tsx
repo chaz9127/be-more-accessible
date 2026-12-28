@@ -15,8 +15,8 @@ const Footer = () => {
       url: '/articles/gaming',
     },
     {
-      title: 'Web Accessibility Statement',
-      url: '/about',
+      title: 'Accessibility Statement',
+      url: '/accessibility-statement',
     },
   ]
   return (

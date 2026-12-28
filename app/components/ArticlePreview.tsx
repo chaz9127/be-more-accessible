@@ -32,7 +32,7 @@ const ArticlePreview = ({
   )
 
   return (
-    <article className="relative max-w-87 overflow-hidden rounded-xl border border-border-strong bg-background focus-within:outline-2 focus-within:outline-offset-2 max-tablet:max-w-none">
+    <article className="relative max-w-87 overflow-hidden rounded-xl border border-border bg-background focus-within:outline-2 focus-within:outline-offset-2 max-tablet:max-w-none">
       <div className="overflow-hidden">
         <Image
           className="w-full"
@@ -47,7 +47,7 @@ const ArticlePreview = ({
         {tags.map((tag, idx) => (
           <Tag key={`article-preview-${tag}-${idx}`}>{tag}</Tag>
         ))}
-        <h3 className="mt-3 text-2xl font-bold underline underline-offset-6">
+        <h3 className="mt-3 text-2xl font-bold">
           <Link
             href={`/article/${slug}`}
             className="after:absolute after:inset-0 focus-visible:outline-none"
