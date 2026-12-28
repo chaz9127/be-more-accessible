@@ -46,6 +46,12 @@ const Footer = () => {
           </ul>
         </div>
       </div>
+      <p className="mx-auto w-11/12 max-w-300 px-2 pb-10 text-muted">
+        &copy; 2026 Hand coded by{' '}
+        <a className="text-link underline" href="https://chasani.dev">
+          Chasani Douglas
+        </a>
+      </p>
     </footer>
   )
 }
