@@ -22,7 +22,7 @@ const Footer = () => {
   ]
   return (
     <footer className="mt-10 bg-surface">
-      <div className="mx-auto max-w-300 flex w-11/12 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
+      <div className="mx-auto flex w-11/12 max-w-300 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
         <div className="max-w-120">
           <h2 className="text-xl font-bold">Be More Accessible</h2>
           <p className="mt-3 text-lg">

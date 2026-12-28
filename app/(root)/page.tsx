@@ -39,12 +39,20 @@ export default function Home() {
                 text="Read the article →"
               />
             </div>
-            <div className="my-15 flex max-w-120 flex-1 items-center justify-center rounded-2xl bg-[#CBD7EE]/50 max-tablet:my-0 max-tablet:w-full max-tablet:max-w-full overflow-hidden">
-              <Image className='w-full' loading="eager" width={451} height={341} src="/images/ai-accessibility.webp" alt="Image depicting AI and Accessibility" />
+            <div className="my-15 flex max-w-120 flex-1 items-center justify-center overflow-hidden rounded-2xl bg-[#CBD7EE]/50 max-tablet:my-0 max-tablet:w-full max-tablet:max-w-full">
+              <Image
+                className="w-full"
+                loading="eager"
+                width={451}
+                height={341}
+                src="/images/ai-accessibility.webp"
+                alt="Image depicting AI and Accessibility"
+              />
             </div>
           </div>
         </article>
       </section>
+      <section></section>
     </div>
   )
 }
