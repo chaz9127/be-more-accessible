@@ -43,16 +43,16 @@ const AccessibilityToolbar = () => {
   return (
     <section
       aria-label="Accessibility options"
-      className="flex min-h-15 items-center bg-surface font-bold"
+      className="flex min-h-15 items-end bg-surface py-2 font-bold"
     >
-      <div className="mx-auto flex w-11/12 max-w-300 items-center justify-end max-mobile:flex-col max-mobile:items-start max-mobile:gap-2 max-mobile:py-2">
+      <div className="mx-auto flex w-11/12 max-w-300 items-end justify-between max-mobile:flex-col max-mobile:items-start max-mobile:gap-2 max-mobile:py-2">
         <div
           role="group"
           aria-labelledby="accessibility-text-size"
-          className="flex flex-wrap items-center justify-end gap-2 max-mobile:flex-col max-mobile:items-start"
+          className="flex flex-wrap items-center justify-start gap-2 max-mobile:flex-col max-mobile:items-start"
         >
           <span id="accessibility-text-size">Text Size</span>
-          <div className="flex flex-wrap gap-2">
+          <div className="me-8 flex flex-wrap gap-2">
             {MULTIPLIERS.map((multi) => {
               const isActive = textScale === multi.amount
               return (
@@ -71,8 +71,9 @@ const AccessibilityToolbar = () => {
             })}
           </div>
         </div>
-        <div className="flex justify-end tablet:px-8">
+        <div className="flex justify-end">
           <Button
+            className="text-nowrap"
             aria-pressed={isDark}
             text={'Dark theme'}
             icon={isDark ? 'checkmark' : undefined}

@@ -1,4 +1,3 @@
-import { link } from 'fs'
 import Link from 'next/link'
 
 const Footer = () => {
@@ -21,14 +20,15 @@ const Footer = () => {
     },
   ]
   return (
-    <footer className="mt-10 bg-surface">
+    <footer className="border-t border-t-border-strong">
       <div className="mx-auto flex w-11/12 max-w-300 justify-start gap-16 px-2 py-10 max-mobile:flex-col">
         <div className="max-w-120">
           <h2 className="text-xl font-bold">Be More Accessible</h2>
           <p className="mt-3 text-lg">
             A personal project about web and game accessibility. Automated tools
-            find only part of the problems, and so does this site's own testing.
-            The accessibility statement lists what has and hasn't been checked.
+            find only part of the problems, and so does this site&apos;s own
+            testing. The accessibility statement lists what has and hasn&apos;t
+            been checked.
           </p>
         </div>
         <div>
