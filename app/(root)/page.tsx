@@ -51,7 +51,7 @@ export default function Home() {
           </p>
         </section>
         <section id="latest-article" className="mt-10 px-2">
-          <strong className="text-3xl">Latest article</strong>
+          <h2 className="text-3xl">Latest article</h2>
           <article className="mt-4 flex flex-col rounded-2xl bg-feature-bg p-8 text-white">
             <div className="flex items-center gap-12 max-tablet:flex-col">
               <div className="flex-1">
@@ -59,9 +59,9 @@ export default function Home() {
                   <Tag>Web</Tag>
                   <Tag>AI</Tag>
                 </div>
-                <h2 className="mt-5 text-3xl leading-tight tablet:text-5xl">
+                <h3 className="mt-5 text-3xl leading-tight tablet:text-5xl">
                   How AI can help with accessibility, and where it can&rsquo;t
-                </h2>
+                </h3>
                 <p className="mt-5 max-w-prose leading-loose">
                   AI is good at explaining problems and drafting fixes. It
                   can&rsquo;t certify that anything is accessible. Here is a
@@ -70,7 +70,7 @@ export default function Home() {
                 </p>
                 <p className="mt-5">Dec 8, 2026 · 9 min read</p>
                 <Button
-                  className="mt-5 bg-white text-sm font-bold text-feature-cta-text"
+                  className="white-focus-visible-outline mt-5 bg-white text-sm font-bold text-feature-cta-text"
                   text="Read the article →"
                 />
               </div>
@@ -90,7 +90,7 @@ export default function Home() {
       </div>
       <div id="more-articles" className="mt-10 w-full bg-surface px-6">
         <div className="mx-auto w-11/12 max-w-300 px-2 py-16">
-          <strong className="text-3xl">More articles</strong>
+          <h2 className="text-3xl">More articles</h2>
           <div className="mt-6 flex justify-between gap-6 max-tablet:flex-col">
             {ARTICLES.map((article) => (
               <ArticlePreview key={article.title} {...article} />

@@ -1,3 +1,10 @@
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Be More Accessible | Accessibility Statement',
+  description: 'Accessibility statement for Be More Accessible',
+}
+
 const AccessibilityStatement = () => {
   return (
     <div className="mx-auto w-11/12 max-w-300 px-2 py-10 font-medium">
